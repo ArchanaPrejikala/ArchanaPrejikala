@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Archana 👋
 
-<!--
-**ArchanaPrejikala/ArchanaPrejikala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Automation Engineer with 4+ years of experience in Software Testing, Test Automation, and API Testing.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Playwright
+- Python
+- Postman
+- Azure DevOps
+- AWS Cloud Security
+- Cybersecurity
+- Agile Testing
+
+## Featured Projects
+
+### Playwright Automation Framework
+- Page Object Model
+- Reusable Utilities
+- Screenshot Capture
+- Video Recording
+- Pytest Fixtures
+
+### AWS Cloud Security Architecture
+- VPC
+- EC2
+- IAM
+- Security Groups
+- RDS
+- S3
+- WAF
+
+### AI-Based Intrusion Detection System
+- Random Forest
+- SVM
+- Decision Tree
